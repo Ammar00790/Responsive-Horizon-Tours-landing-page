@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Horizon Travels & Tours | Curated Adventures & Private Transfers</title>
+    <link rel="preconnect" href="https://googleapis.com" />
+    <link rel="preconnect" href="https://gstatic.com" crossorigin />
+    <link href="https://googleapis.com" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- Top Utility Bar -->
+    <div class="top-bar">
+        <div class="container top-bar-inner">
+            <div class="top-contact">
+                <a href="tel:+18005550199">📞 +92 308 9884430</a>
+                <a href="mailto:bookings@horizontravels.demo">✉️ bookings.horizontravels@Gmail.com</a>
+            </div>
+            <div class="top-badge">24/7 Airport Pickup &amp; Private Tour Support</div>
+        </div>
+    </div>
+
+    <!-- Sticky Navigation -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-inner">
+            <a href="#" class="logo">Horizon<span>Tours</span></a>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="#services">Services</a>
+                <a href="#packages">Tour Packages</a>
+                <a href="#quote">Get a Quote</a>
+                <a href="#about">Why Us</a>
+                <a href="#quote" class="btn btn-primary nav-cta">Book Now</a>
+            </nav>
+
+            <button class="hamburger" id="hamburger" aria-label="Toggle Menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-overlay"></div>
+            <div class="container hero-content">
+                <span class="hero-tag">Top-Rated Local Guides &amp; Transfers</span>
+                <h1>Your Ultimate Island &amp; Coastal Adventure Starts Here</h1>
+                <p>Private airport transfers, custom day excursions, and unforgettable sightseeing tours tailored to
+                    your schedule.</p>
+
+                <!-- Search / Quick Filter Bar -->
+                <form class="hero-search" id="heroSearchForm">
+                    <div class="search-field">
+                        <label for="destinationSelect">Destination</label>
+                        <select id="destinationSelect">
+                            <option value="all">All Destinations</option>
+                            <option value="lagoon">Blue Lagoon &amp; Falls</option>
+                            <option value="coast">Coral Coast &amp; Beaches</option>
+                            <option value="heritage">Old Town &amp; Culture</option>
+                        </select>
+                    </div>
+                    <div class="search-field">
+                        <label for="tourDate">Preferred Date</label>
+                        <input type="date" id="tourDate" />
+                    </div>
+                    <div class="search-field">
+                        <label for="guestCount">Guests</label>
+                        <select id="guestCount">
+                            <option value="1-2">1 – 2 Guests</option>
+                            <option value="3-5">3 – 5 Guests</option>
+                            <option value="6+">6+ Group</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn btn-accent">Find Tours</button>
+                </form>
+
+                <!-- Trust Strip -->
+                <div class="trust-strip">
+                    <div class="trust-item"><strong>4.9 ★</strong> Google Reviews (420+)</div>
+                    <div class="trust-item"><strong>100%</strong> Licensed &amp; Insured Fleet</div>
+                    <div class="trust-item"><strong>Free</strong> Cancellation up to 24h</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Core Services Section -->
+        <section class="section" id="services">
+            <div class="container">
+                <div class="section-header">
+                    <span class="eyebrow">What We Offer</span>
+                    <h2>Seamless Travel From Arrival to Departure</h2>
+                    <p>Whether you need a reliable airport pickup or a full-day guided excursion, we handle every
+                        detail.</p>
+                </div>
+
+                <div class="grid-3">
+                    <article class="service-card">
+                        <img src="/Assets/Service Card 1 Guided Day Tours.jpeg"
+                            alt="Lush green waterfall and guided day tour walkway" loading="lazy" />
+                        <div class="service-body">
+                            <h3>Guided Day Tours</h3>
+                            <p>Explore hidden waterfalls, scenic beaches, and local landmarks with experienced, friendly
+                                local guides.</p>
+                            <a href="#packages" class="text-link">Explore Tours →</a>
+                        </div>
+                    </article>
+
+                    <article class="service-card">
+                        <img src="/Assets/Service Card 2 Private Airport Transfers.jpeg" Chauffeur opening black luxury
+                            SUV at airport" loading="lazy" />
+                        <div class="service-body">
+                            <h3>Private Airport Transfers</h3>
+                            <p>Punctual, air-conditioned door-to-door airport pickups with real-time flight tracking and
+                                zero wait fees.</p>
+                            <a href="#quote" class="text-link">Calculate Transfer →</a>
+                        </div>
+                    </article>
+
+                    <article class="service-card">
+                        <img src="/Assets/Service Card 3 Custom Group Packages.jpeg"
+                            alt="Travelers enjoying a coastal road trip" loading="lazy" />
+                        <div class="service-body">
+                            <h3>Custom Group Packages</h3>
+                            <p>Build a personalized multi-stop itinerary for families, couples, or corporate retreats at
+                                transparent rates.</p>
+                            <a href="https://wa.me" target="_blank" rel="noopener" class="text-link">Chat on WhatsApp
+                                →</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tabbed Tour Packages Section -->
+        <section class="section bg-light" id="packages">
+            <div class="container">
+                <div class="section-header">
+                    <span class="eyebrow">Popular Experiences</span>
+                    <h2>Featured Tour Packages</h2>
+                    <p>Switch categories below to browse our best-selling excursions and trending seasonal trips.</p>
+                </div>
+
+                <!-- JS Category Tabs -->
+                <div class="tabs" role="tablist">
+                    <button class="tab-btn active" data-filter="all" role="tab">All Packages</button>
+                    <button class="tab-btn" data-filter="bestseller" role="tab">Best Selling</button>
+                    <button class="tab-btn" data-filter="trending" role="tab">Trending Now</button>
+                </div>
+
+                <div class="grid-3" id="packagesGrid">
+                    <!-- Card 1 -->
+                    <article class="package-card" data-category="bestseller" data-dest="lagoon">
+                        <div class="card-media">
+                            <span class="price-badge">From $45 / person</span>
+                            <img src="/Assets/Tour Card 1 Crystal Lagoon & Waterfall Escape.jpeg"
+                                alt="Crystal Blue Lagoon & Waterfall Tour" loading="lazy" />
+                        </div>
+                        <div class="card-content">
+                            <div class="card-meta">📍 Blue Lagoon • ⏱ 6 Hours</div>
+                            <h3>Crystal Lagoon &amp; Waterfall Escape</h3>
+                            <ul class="card-features">
+                                <li>✓ Round-trip hotel pickup included</li>
+                                <li>✓ Entry tickets &amp; guided cliff walk</li>
+                                <li>✓ Complimentary bottled water</li>
+                            </ul>
+                            <button class="btn btn-primary btn-block book-trigger"
+                                data-tour="Crystal Lagoon & Waterfall Escape">Book This Tour</button>
+                        </div>
+                    </article>
+
+                    <!-- Card 2 -->
+                    <article class="package-card" data-category="trending" data-dest="coast">
+                        <div class="card-media">
+                            <span class="price-badge">From $65 / person</span>
+                            <img src="/Assets/Tour Card 2 Sunset Catamaran & Reef Snorkel.jpeg"
+                                alt="Sunset Catamaran & Snorkel Cruise" loading="lazy" />
+                        </div>
+                        <div class="card-content">
+                            <div class="card-meta">📍 Coral Coast • ⏱ 4 Hours</div>
+                            <h3>Sunset Catamaran &amp; Reef Snorkel</h3>
+                            <ul class="card-features">
+                                <li>✓ Snorkeling gear &amp; safety briefing</li>
+                                <li>✓ Fresh tropical fruit &amp; refreshments</li>
+                                <li>✓ Panoramic sunset coastal cruise</li>
+                            </ul>
+                            <button class="btn btn-primary btn-block book-trigger"
+                                data-tour="Sunset Catamaran & Reef Snorkel">Book This Tour</button>
+                        </div>
+                    </article>
+
+                    <!-- Card 3 -->
+                    <article class="package-card" data-category="bestseller" data-dest="heritage">
+                        <div class="card-media">
+                            <span class="price-badge">From $35 / person</span>
+                            <img src="/Assets/Tour Card 3 Historic Old Town & Culinary Walk.jpeg"
+                                alt="Historic Old Town & Culinary Walk" loading="lazy" />
+                        </div>
+                        <div class="card-content">
+                            <div class="card-meta">📍 Old Town • ⏱ 3.5 Hours</div>
+                            <h3>Historic Old Town &amp; Culinary Walk</h3>
+                            <ul class="card-features">
+                                <li>✓ Certified local heritage storyteller</li>
+                                <li>✓ 4 authentic street-food tastings</li>
+                                <li>✓ Small group (max 10 travelers)</li>
+                            </ul>
+                            <button class="btn btn-primary btn-block book-trigger"
+                                data-tour="Historic Old Town & Culinary Walk">Book This Tour</button>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Quote & Booking Section -->
+        <section class="section" id="quote">
+            <div class="container quote-layout">
+                <div class="quote-info">
+                    <span class="eyebrow">Instant Request</span>
+                    <h2>Get a Custom Transfer or Tour Quote</h2>
+                    <p>Select your service type, fill in your trip details, and our dispatch team will confirm
+                        availability within 15 minutes.</p>
+
+                    <div class="stats-row" id="statsSection">
+                        <div class="stat-box">
+                            <span class="stat-num" data-target="1250">0</span><span class="stat-plus">+</span>
+                            <p>Happy Travelers</p>
+                        </div>
+                        <div class="stat-box">
+                            <span class="stat-num" data-target="99">0</span><span class="stat-plus">%</span>
+                            <p>On-Time Pickups</p>
+                        </div>
+                        <div class="stat-box">
+                            <span class="stat-num" data-target="8">0</span><span class="stat-plus">+</span>
+                            <p>Years Experience</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="quote-card">
+                    <div class="form-tabs">
+                        <button type="button" class="form-tab active" data-mode="transfer">Airport Transfer</button>
+                        <button type="button" class="form-tab" data-mode="tour">Tour / Custom Trip</button>
+                    </div>
+
+                    <form id="quoteForm" novalidate>
+                        <input type="hidden" id="serviceMode" value="Airport Transfer" />
+
+                        <div class="form-group">
+                            <label for="fullName">Full Name *</label>
+                            <input type="text" id="fullName" placeholder="e.g. Sarah Jenkins" required />
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" placeholder="sarah@example.com" required />
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">WhatsApp / Phone *</label>
+                                <input type="tel" id="phone" placeholder="+1 555 234 5678" required />
+                            </div>
+                        </div>
+
+                        <div id="transferFields">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="pickupLocation">Pickup Airport / Hotel *</label>
+                                    <input type="text" id="pickupLocation"
+                                        placeholder="International Airport (Terminal 1)" />
+                                </div>
+                                <div class="form-group">
+                                    <label for="dropoffLocation">Drop-off Destination *</label>
+                                    <input type="text" id="dropoffLocation" placeholder="Coral Bay Resort" />
+                                </div>
+                            </div>
+                        </div>
+
+                        <div id="tourFields" class="hidden">
+                            <div class="form-group">
+                                <label for="selectedTourInput">Selected Tour / Custom Request</label>
+                                <input type="text" id="selectedTourInput"
+                                    placeholder="Crystal Lagoon & Waterfall Escape" />
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="tripDate">Travel Date *</label>
+                                <input type="date" id="tripDate" required />
+                            </div>
+                            <div class="form-group">
+                                <label for="passengers">Passengers</label>
+                                <input type="number" id="passengers" min="1" max="30" value="2" />
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn btn-accent btn-block">Request Free Quote</button>
+                        <p class="form-feedback" id="formFeedback" aria-live="polite"></p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer" id="about">
+        <div class="container footer-grid">
+            <div>
+                <a href="#" class="logo footer-logo">Horizon<span>Tours</span></a>
+                <p class="footer-desc">Licensed local tour operator providing reliable airport transfers, private
+                    drivers, and curated coastal excursions.</p>
+            </div>
+            <div>
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#services">Our Services</a></li>
+                    <li><a href="#packages">Tour Packages</a></li>
+                    <li><a href="#quote">Airport Transfers</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Contact &amp; Hours</h4>
+                <ul>
+                    <li>Open Daily: 6:00 AM – 11:00 PM</li>
+                    <li>Phone: +1 (800) 555-0199</li>
+                    <li>Email: bookings@horizontravels.demo</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 Horizon Travels &amp; Tours. Built with clean HTML, CSS &amp; JavaScript.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
