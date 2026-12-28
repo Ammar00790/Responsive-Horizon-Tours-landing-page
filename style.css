@@ -177,7 +177,7 @@ a {
   display: flex;
   align-items: center;
   padding: 4.5rem 0;
-  background: url('/Assets/Main\ Hero\ Banner..jpeg') center/cover no-repeat;
+  background: url('assets/hero-beach.jpeg') center/cover no-repeat;
   color: var(--white);
 }
 
